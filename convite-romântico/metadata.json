@@ -1,0 +1,6 @@
+{
+  "name": "Convite Romântico",
+  "description": "Um mini site de convite romântico interativo e elegante.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
